@@ -130,7 +130,7 @@ You can start with any of them. They are different ways to work with the same pr
 | Product | Use it to | Status |
 |---|---|---|
 | [**Web app**](https://www.playpingpong.app/table) | build requests, collections and test suites, and run and examine them, without installing anything | Available |
-| [**Browser extension**](https://github.com/play-pingpong/pingpong-extension) | let the web app reach servers that don't allow requests from web pages | In review at the Chrome, Firefox and Apple stores |
+| [**Browser extension**](https://github.com/play-pingpong/pingpong-extension) | let the web app reach servers that don't allow requests from web pages | Available for [Chrome](https://chromewebstore.google.com/detail/pingpong-api-testing-tool/gbabdmkdmcdoiniobiijnlkamaplleaa), in review for Firefox and Safari |
 | [**Command line**](https://github.com/play-pingpong/pingpong-cli) | run a project in a terminal or in CI/CD | In development, can be built from source |
 | [**Command line for Node.js**](https://www.npmjs.com/package/@pingpong-js/cli) | send and check single requests, and run load tests. It can't run project folders and will be replaced by the one above | Available on npm |
 | [**Core**](https://www.npmjs.com/package/@pingpong-js/core) | run a project from your own JavaScript code | Available on npm |
