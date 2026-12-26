@@ -6,7 +6,7 @@
 
 PingPong turns the first request you try into the test that protects it, the collection your team shares and the check that guards every release. All of it lives in one place: your project.
 
-[**Open the web app**](https://www.playpingpong.app/table) · [Website](https://www.playpingpong.app/) · [Downloads](https://www.playpingpong.app/downloads) · [Support](https://www.playpingpong.app/support)
+[**Open the web app**](https://www.playpingpong.app/table) · [Website](https://www.playpingpong.app/) · [Philosophy](https://www.playpingpong.app/philosophy) · [Roadmap](https://www.playpingpong.app/roadmap) · [Downloads](https://www.playpingpong.app/downloads) · [Support](https://www.playpingpong.app/support)
 
 ---
 
@@ -26,7 +26,7 @@ That is the same knowledge, written five times, in five places. On the first day
 
 **We think all of this should be one thing, and that it should start on the first day.** The request you send while writing an endpoint is already the beginning of its test, of the shared collection, of the CI job and of the documentation. You shouldn't have to write it again. You should only have to keep it.
 
-That is what PingPong is for.
+That is what PingPong is for. Our [philosophy](https://www.playpingpong.app/philosophy) says more about what we believe in.
 
 ## One project, from the first line to every release
 
@@ -136,7 +136,7 @@ You can start with any of them. They are different ways to work with the same pr
 | [**Core**](https://www.npmjs.com/package/@pingpong-js/core) | run a project from your own JavaScript code | Available on npm |
 | [**Fetch**](https://www.npmjs.com/package/@pingpong-js/fetch) | call APIs from your application, with plugins for caching, retries and validation | Available on npm |
 | **Desktop app** | work directly with the project folders on your disk | Planned |
-| **Python and Go clients** | call APIs from these languages | Planned |
+| **Python and Go** | call APIs from these languages, and run your project with pytest and `go test` | Planned |
 
 ## Where we are, and what comes next
 
@@ -144,8 +144,11 @@ PingPong is young. The web app and the npm packages are ready to use. The bigges
 
 1. **Release the command line** for Linux, macOS and Windows.
 2. **Build the desktop app**, which opens and saves project folders directly, without importing and exporting.
-3. **Create documentation from a project**, so that the description of an API always matches its tests.
-4. **Support more languages**, starting with Python and Go.
+3. **Teach Fetch to remember.** While you develop, it saves the calls your app makes as requests in your project. You need an HTTP client anyway, and this one creates your tests along the way. We try this in JavaScript first.
+
+Later, we want the same for Python and Go, and documentation that comes from the same files as your tests.
+
+The [roadmap](https://www.playpingpong.app/roadmap) shows the details.
 
 ## Questions and answers
 
