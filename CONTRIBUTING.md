@@ -11,7 +11,7 @@ Open an issue in the repository of the tool that is affected:
 | Web app, `@pingpong-js/core` | [pingpong-pwa](https://github.com/play-pingpong/pingpong-pwa/issues) |
 | Browser extension | [pingpong-extension](https://github.com/play-pingpong/pingpong-extension/issues) |
 | Command line in Rust | [pingpong-cli](https://github.com/play-pingpong/pingpong-cli/issues) |
-| `@pingpong-js/fetch`, its plugins and `@pingpong-js/cli` | [pingpong-js](https://github.com/play-pingpong/pingpong-js/issues) |
+| `@pingpong-js/fetch` and its plugins | [pingpong-js](https://github.com/play-pingpong/pingpong-js/issues) |
 | Project format | [pingpong-format](https://github.com/play-pingpong/pingpong-format/issues) |
 
 Please include:
