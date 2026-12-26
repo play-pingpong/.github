@@ -38,7 +38,7 @@ With PingPong, everything about your API is a folder in your repository, next to
 | **Organize** | Build the collection as you go: folders, shared authentication, and environments for development, staging and production. | Available |
 | **Test** | Add checks to the requests you already have, and combine them into suites, such as "sign up, order, pay". | Available |
 | **Share** | Export the project from the app and commit it. Your team gets the same requests and tests with the next `git pull`, and reviews every change to them. | Available |
-| **Automate** | Run the suites from the command line in your CI/CD pipeline, so a broken API never reaches a release. | In development |
+| **Automate** | Run the suites from the command line in your CI/CD pipeline, so a broken API never reaches a release. | Available |
 | **Investigate** | Run a suite in the app, see which check failed and why, and compare it with the last run. | Available |
 | **Document** | Publish documentation that comes from the same files, so it can't drift away from the API. | Planned |
 
@@ -131,8 +131,7 @@ You can start with any of them. They are different ways to work with the same pr
 |---|---|---|
 | [**Web app**](https://www.playpingpong.app/table) | build requests, collections and test suites, and run and examine them, without installing anything | Available |
 | [**Browser extension**](https://github.com/play-pingpong/pingpong-extension) | let the web app reach servers that don't allow requests from web pages | Available for [Chrome](https://chromewebstore.google.com/detail/pingpong-api-testing-tool/gbabdmkdmcdoiniobiijnlkamaplleaa), in review for Firefox and Safari |
-| [**Command line**](https://github.com/play-pingpong/pingpong-cli) | run a project in a terminal or in CI/CD | In development, can be built from source |
-| [**Command line for Node.js**](https://www.npmjs.com/package/@pingpong-js/cli) | send and check single requests, and run load tests. It can't run project folders and will be replaced by the one above | Available on npm |
+| [**Command line**](https://github.com/play-pingpong/pingpong-cli) | run a project in a terminal or in CI/CD | Available for Linux, macOS and Windows |
 | [**Core**](https://www.npmjs.com/package/@pingpong-js/core) | run a project from your own JavaScript code | Available on npm |
 | [**Fetch**](https://www.npmjs.com/package/@pingpong-js/fetch) | call APIs from your application, with plugins for caching, retries and validation | Available on npm |
 | **Desktop app** | work directly with the project folders on your disk | Planned |
@@ -140,11 +139,10 @@ You can start with any of them. They are different ways to work with the same pr
 
 ## Where we are, and what comes next
 
-PingPong is young. The web app and the npm packages are ready to use. The biggest step right now is the new command line program, because it connects the app with your pipeline. After that:
+PingPong is young. The web app, the command line and the npm packages are ready to use. What comes next:
 
-1. **Release the command line** for Linux, macOS and Windows.
-2. **Build the desktop app**, which opens and saves project folders directly, without importing and exporting.
-3. **Teach Fetch to remember.** While you develop, it saves the calls your app makes as requests in your project. You need an HTTP client anyway, and this one creates your tests along the way. We try this in JavaScript first.
+1. **Build the desktop app**, which opens and saves project folders directly, without importing and exporting.
+2. **Teach Fetch to remember.** While you develop, it saves the calls your app makes as requests in your project. You need an HTTP client anyway, and this one creates your tests along the way. We try this in JavaScript first.
 
 Later, we want the same for Python and Go, and documentation that comes from the same files as your tests.
 
@@ -160,7 +158,7 @@ The [roadmap](https://www.playpingpong.app/roadmap) shows the details.
 
 **What if I stop using PingPong?** You keep a folder of readable text files that follow an open standard.
 
-**Can I use it in my pipeline today?** Yes, if you build the [command line program](https://github.com/play-pingpong/pingpong-cli) from source. Ready-made downloads will follow with its first release.
+**Can I use it in my pipeline today?** Yes. The [command line](https://github.com/play-pingpong/pingpong-cli#using-it-in-ci) runs your suites in any pipeline, also as a GitHub Action or with Docker.
 
 **Why the name?** You serve a request, and something comes back.
 
