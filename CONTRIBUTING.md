@@ -32,7 +32,7 @@ Describe the problem you want to solve before the solution you have in mind. Fea
 
 1. For anything larger than a small fix, open an issue first, so that nobody works on something that doesn't fit.
 2. Fork the repository and create a branch from `trunk`, our main branch.
-3. Make the change. The readme of each repository explains how to set it up, build it and run the tests.
+3. Make the change. The file `DEVELOPMENT.md` in each repository explains how to set it up, how it is structured and how to run the tests.
 4. Add a test that fails without your change. For user-facing changes, add a line to the changelog if the repository has one.
 5. Open a pull request against `trunk`. Say what changes for users and how you tested it. All checks have to pass before it is merged.
 
