@@ -1,0 +1,21 @@
+CONTRIBUTING.md
+  s_5183fe015b864a::t_274e9264f50146 14
+profile/README.md
+  s_5183fe015b864a::t_d5e8b4bc258220 41,134,142,144-145,161
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ec017f8eaf0cc1f784763059774154ea867815e6",
+  "prompts": {},
+  "sessions": {
+    "s_5183fe015b864a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8c0bbf29-8d34-48de-8d1f-e9d14bab5725",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Devendra Pratap <dps.manit@gmail.com>"
+    }
+  }
+}
