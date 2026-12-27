@@ -6,7 +6,7 @@
 
 PingPong turns the first request you try into the test that protects it, the collection your team shares and the check that guards every release. All of it lives in one place: your project.
 
-[**Open the web app**](https://www.playpingpong.app/table) · [Website](https://www.playpingpong.app/) · [Philosophy](https://www.playpingpong.app/philosophy) · [Roadmap](https://www.playpingpong.app/roadmap) · [Downloads](https://www.playpingpong.app/downloads) · [Support](https://www.playpingpong.app/support)
+[**Download for Mac**](https://www.playpingpong.app/downloads) · [**Open the web app**](https://www.playpingpong.app/table) · [Website](https://www.playpingpong.app/) · [Philosophy](https://www.playpingpong.app/philosophy) · [Roadmap](https://www.playpingpong.app/roadmap) · [Downloads](https://www.playpingpong.app/downloads) · [Support](https://www.playpingpong.app/support)
 
 ---
 
@@ -72,7 +72,7 @@ runtime:
         scope: runtime
 ```
 
-You don't have to write it by hand. The web app creates it while you click. The next request uses `{{customerId}}`, and a suite puts both in order:
+You don't have to write it by hand. The app creates it while you click. The next request uses `{{customerId}}`, and a suite puts both in order:
 
 ```yaml
 # shop/suites/orders.suite.yaml
@@ -129,19 +129,19 @@ You can start with any of them. They are different ways to work with the same pr
 
 | Product | Use it to | Status |
 |---|---|---|
-| [**Web app**](https://www.playpingpong.app/table) | build requests, collections and test suites, and run and examine them, without installing anything | Available |
+| [**Mac app**](https://github.com/play-pingpong/pingpong-desktop) | build requests, collections and test suites, and run and examine them, directly in the project folder on your disk | Beta, [download it](https://www.playpingpong.app/downloads) |
+| [**Web app**](https://www.playpingpong.app/table) | do the same in a browser, without installing anything | Available |
 | [**Browser extension**](https://github.com/play-pingpong/pingpong-extension) | let the web app reach servers that don't allow requests from web pages | Available for [Chrome](https://chromewebstore.google.com/detail/pingpong-api-testing-tool/gbabdmkdmcdoiniobiijnlkamaplleaa), in review for Firefox and Safari |
 | [**Command line**](https://github.com/play-pingpong/pingpong-cli) | run a project in a terminal or in CI/CD | Available for Linux, macOS and Windows |
 | [**Core**](https://www.npmjs.com/package/@pingpong-js/core) | run a project from your own JavaScript code | Available on npm |
 | [**Fetch**](https://www.npmjs.com/package/@pingpong-js/fetch) | call APIs from your application, with plugins for caching, retries and validation | Available on npm |
-| **Desktop app** | work directly with the project folders on your disk | Planned |
 | **Python and Go** | call APIs from these languages, and run your project with pytest and `go test` | Planned |
 
 ## Where we are, and what comes next
 
-PingPong is young. The web app, the command line and the npm packages are ready to use. What comes next:
+PingPong is young. The web app, the command line and the npm packages are ready to use, and the Mac app is out as a beta. What comes next:
 
-1. **Build the desktop app**, which opens and saves project folders directly, without importing and exporting.
+1. **Finish the Mac app.** GraphQL, forms with files and signing in through the browser are still missing, and it should update itself. Windows and Linux come after that.
 2. **Teach Fetch to remember.** While you develop, it saves the calls your app makes as requests in your project. You need an HTTP client anyway, and this one creates your tests along the way. We try this in JavaScript first.
 
 Later, we want the same for Python and Go, and documentation that comes from the same files as your tests.
