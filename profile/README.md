@@ -131,7 +131,7 @@ You can start with any of them. They are different ways to work with the same pr
 |---|---|---|
 | [**Mac app**](https://github.com/play-pingpong/pingpong-desktop) | build requests, collections and test suites, and run and examine them, directly in the project folder on your disk | Beta, [download it](https://www.playpingpong.app/downloads) |
 | [**Web app**](https://www.playpingpong.app/table) | do the same in a browser, without installing anything | Available |
-| [**Browser extension**](https://github.com/play-pingpong/pingpong-extension) | let the web app reach servers that don't allow requests from web pages | Available for [Chrome](https://chromewebstore.google.com/detail/pingpong-api-testing-tool/gbabdmkdmcdoiniobiijnlkamaplleaa), in review for Firefox and Safari |
+| [**Browser extension**](https://github.com/play-pingpong/pingpong-extension) | let the web app reach servers that don't allow requests from web pages | Available for [Chrome](https://chromewebstore.google.com/detail/pingpong-api-testing-tool/gbabdmkdmcdoiniobiijnlkamaplleaa) and [Firefox](https://addons.mozilla.org/firefox/addon/pingpong-api-testing-tool/), in review for Safari |
 | [**Command line**](https://github.com/play-pingpong/pingpong-cli) | run a project in a terminal or in CI/CD | Available for Linux, macOS and Windows |
 | [**Core**](https://www.npmjs.com/package/@pingpong-js/core) | run a project from your own JavaScript code | Available on npm |
 | [**Fetch**](https://www.npmjs.com/package/@pingpong-js/fetch) | call APIs from your application, with plugins for caching, retries and validation | Available on npm |
